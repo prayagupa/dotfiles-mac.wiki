@@ -8,7 +8,7 @@ Search whole project | C-Shift-f |   | ditto
 Copy a line buffer | alt w |   | alt w
 Move a line up | alt-shift-arrow up/down | alt + arrow up | alt up/down
 Delete a line | C-k |   | Command shift k
-Find a file | C x C fFind class: Alt Shift g | C x C f | ditto
+Find a file | C x C fFind class: Alt Shift g | C x C f | Command p
 View “Type info” | alt = |   |  
 Duplicate line buffer | Command - d |   | Shift Command arrow down
 Undo | C _ |   | C _
