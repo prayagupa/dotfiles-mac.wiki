@@ -1,29 +1,31 @@
 Edit | intellij | eclipse | vscode
 -- | -- | -- | --
-Search/Replace | C-s (alt s for next match)alt Shift 5 | Ctrl h | C-salt+shift+5
-Cut | C Shift Backspace | Ctrl w | Ctrl - w
-Copy | alt w | alt w |  
-Select all | C x h | C x h | C  x h
-Search whole project | C-Shift-f |   | ditto
-Copy a line buffer | alt w |   | alt w
-Move a line up | alt-shift-arrow up/down | alt + arrow up | alt up/down
+Search/ Find| C-s (alt s for next match) |  | default: C-s
+Replace | alt Shift 5 | Ctrl h | default: Command-Shift-f
+Clipboard Cut | C Shift Backspace | Ctrl w | default: Ctrl - x
+Clipboard Copy | Alt w | Alt w |  
+Clipboard Paste | Ctrl-y | Ctrl-y |  
+Select all | C x h | C x h | C x h
+Search whole project | C-Shift-f |   | default: Command Shift f
+Copy a line buffer | Alt w |   | Alt w
+Move a line up | alt-shift-arrow up/down | Alt + arrow up | Alt up/down
 Delete a line | C-k |   | Command shift k
-Find a file | C x C fFind class: Alt Shift g | C x C f | Command p
+Find a file | C x C f, Find class: Alt Shift g | C x C f | Command p
 View “Type info” | alt = |   |  
 Duplicate line buffer | Command - d |   | Shift Command arrow down
 Undo | C _ |   | C _
-Redo | alt _alt / (spacemacs) |   | alt _
+Redo | Alt _ , Alt / (spacemacs) |   | Alt _
 
 --
 
 Navigate |   |  
 -- | -- | --
 Purpose | emacs mode keymap | eclipse | vscode
-Switcher (Switch window)- previous tab- next tab | C-x p/nOr alt left/ right | alt command left/ right | alt command left/ right
-Exit Window | C -x k / c-f4 | C x k |  
+Switcher (Switch window)- previous tab- next tab | C-x p/nOr alt left/ right | Alt Command left/ right | Alt Command left/ right (also Ctrl-w to select window to switch)
+Close/Exit Window | C -x k / c-f4 | default: Command w |  
 Navigate code/ | C-alt-g / f4 |   |  
 Find Usage | C-alt-g / f4 | C-alt-g |  
-Go home | C aC homealt f/b (move a word forward/back) | C a |  
+Go home | C a, C home, alt f/b (move a word forward/back) | C a |  
 Start of document | C > |   |  
 Go end | C f/b (move forward/back one char)C eC p/n previous/next line |   |  
 End of document | C < |   |  
@@ -36,8 +38,6 @@ Navigate back | C Alt <- |   |  
 
 View
 ---
-
-<b id="docs-internal-guid-00621e9d-7fff-a505-a1bf-9cb468e8c144" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
 
 Show hierarchy(Show usage) | C-h
 -- | --
@@ -57,4 +57,3 @@ Move a line up | alt-shift-arrow up/down | alt-up/down
 View “Type info” | Alt = |  
 rename | C alt S T |  
 
-</div><br></b>
